@@ -1,0 +1,41 @@
+const forumPosts = [
+  {
+    id: 1,
+    author: 'Ramesh K.',
+    role: 'Citizen · Hyderabad',
+    avatar: 'R',
+    time: '2h ago',
+    content: 'Why is the road on Tarnaka still under repair for the 3rd month? No updates from the MLA\'s office.',
+    likes: 34,
+    comments: 8,
+    liked: false,
+    tag: 'Infrastructure',
+  },
+  {
+    id: 2,
+    author: 'MP Anika Sharma',
+    role: 'Member of Parliament',
+    avatar: 'A',
+    time: '5h ago',
+    content: 'Dear residents, I am happy to announce that the Water Board has approved the new pipeline for ward 14. Work begins next Monday. Please report any issues to my helpline.',
+    likes: 127,
+    comments: 45,
+    liked: false,
+    tag: 'Official Update',
+    isPolitician: true,
+  },
+  {
+    id: 3,
+    author: 'Fatima Z.',
+    role: 'Citizen · Secunderabad',
+    avatar: 'F',
+    time: '1d ago',
+    content: 'The new parks are great! But we need more seating and lights for evening walks. Anyone else agree?',
+    likes: 19,
+    comments: 6,
+    liked: false,
+    tag: 'Parks & Recreation',
+  },
+];
+
+export default forumPosts;
